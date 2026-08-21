@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# uploaded files are runtime data, not source
+uploads/*
+!uploads/.gitkeep
+
+# Claude Code working files
+CLAUDE.md
+RESUME.md
+.claude/
