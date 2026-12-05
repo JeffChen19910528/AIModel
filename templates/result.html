@@ -9,7 +9,7 @@
   <p>The image is classified as: {{ result }}</p>
   <ul>
     {% for imagenet_id, label, score in predictions %}
-      <li>{{ label }}: {{ score }}</li>
+      <li>{{ label }}: {{ "%.4f"|format(score) }}</li>
     {% endfor %}
   </ul>
   <img src="{{ url_for('main.uploaded_file', filename=filename) }}" alt="Uploaded Image">

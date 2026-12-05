@@ -6,8 +6,9 @@
 </head>
 <body>
   <h1>Upload Image</h1>
+  {% if error %}<p role="alert">{{ error }}</p>{% endif %}
   <form method="post" enctype="multipart/form-data">
-    <input type="file" name="file">
+    <input type="file" name="file" accept=".jpg,.jpeg,.png">
     <input type="submit" value="Upload">
   </form>
 </body>
